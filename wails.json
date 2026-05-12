@@ -1,0 +1,20 @@
+{
+  "$schema": "https://wails.io/schemas/config.v2.json",
+  "name": "lingfeng-downloader",
+  "outputfilename": "lingfeng-downloader",
+  "frontend:install": "npm install",
+  "frontend:build": "npm run build",
+  "frontend:dev:watcher": "npm run dev",
+  "frontend:dev:serverUrl": "auto",
+  "author": {
+    "name": "志豪",
+    "email": "WeChat: zhihao779"
+  },
+  "info": {
+    "companyName": "灵风下载器",
+    "productName": "灵风下载器",
+    "productVersion": "3.2.0",
+    "copyright": "Copyright © 2023 putyy (Original) | 志豪 (Fork)",
+    "comments": "基于 res-downloader (putyy) 修改的资源嗅探下载工具。 Original: https://github.com/putyy/res-downloader"
+  }
+}
